@@ -1,0 +1,467 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.header-section{
+    min-height: 100vh;
+    width: 100%;
+    background-image: url("../images/hero-bg.png");
+     background-position: center;
+     background-size: cover;
+     position: relative;
+
+}
+.name{
+    font-size: 30px;
+    color: aliceblue;
+}
+.name h1 span {
+    background: linear-gradient(90deg, #ff00ff, #ff5a00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.menu ul{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.menu ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 8px 12px;
+    position: relative;
+}
+.menu ul li a{
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    
+}
+.btn-primary button{
+    display: flex;
+    border-radius: 30px;
+    font-size: 20px;
+    padding: 10px 10px;
+    background: linear-gradient(
+    rgba(236, 42, 227, 0.5),
+    rgba(233, 201, 95, 0.7))
+}
+.hambar{
+    align-items: center;
+    padding-top: 20px;
+}
+.nav-container{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+    margin: 0px 100px;
+    position: relative;
+    
+}
+hr{
+    margin-top: 30px;
+    color: gray;
+    font-weight: 100;
+
+}
+.circle-image {
+    position: relative;
+    width: 300px;  
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    padding-top: 250px;
+}
+.circle-image > img {
+    width: 100%;
+    height: auto;
+}
+.circle-image .inner {
+    position: absolute;
+    width: 120px;   
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.circle-image .inner img {
+    width: 100%;
+    height: auto;
+}
+.tech-btn-container {
+    display: flex;              
+    flex-direction: column;     
+    align-items: center;        
+    text-align: center;         
+    margin-top: 100px;          
+    gap: 20px;                  
+}
+.tech-btn-container h2 {
+    font-size: 45px;
+    color: aliceblue;
+    
+}
+.tech-btn-container p {
+    font-size: 20px;
+    color: rgb(156, 156, 155);
+    
+}
+.btn-container{
+    display: flex;
+    gap: 20px;
+}
+.btn-primary2 button{
+    display: flex;
+    border-radius: 30px;
+    font-size: 20px;
+    padding: 10px 10px;
+    background: linear-gradient(
+    rgba(236, 42, 227, 0.5),
+    rgba(233, 201, 95, 0.7))
+}
+.btn-subscribe button{
+    background-color: rgb(24, 17, 31);
+    color: #1DB954;
+    border: 2px solid #1DB954;
+    padding: 10px 15px;
+    border-radius: 30px;
+    font-size: 18px;
+
+}
+.about-product {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 150px;
+    margin-top: 30px;
+    
+}
+.about-product h2{
+    color: aliceblue;
+    font-size: 40px;
+    padding-bottom: 20px;
+}
+.about-product p{
+    color: rgb(108, 109, 109);
+    font-size: 18px;
+}
+.hr-line2{
+    margin: 20px 100px;
+    padding-bottom: 100px;
+    color: rgb(43, 43, 44);
+}
+.stats-section {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-bottom: 100px;
+    text-align: center;
+    flex-wrap: wrap; 
+}
+.stat-box h2 {
+    font-size: 40px;
+    color: #2cff9a; 
+    font-weight: bold;
+}
+.stat-box p {
+    font-size: 14px;
+    color: #b9b9b9;
+    letter-spacing: 1px;
+    margin-top: 8px;
+}
+.why-trchwav-section{
+    background-color: #1A0B2E;
+}
+.why-trchwav-section h1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: aliceblue;
+    margin-bottom: 30px;
+}
+.why-techwave{
+    margin: 0 200px;
+    padding-bottom: 100px;
+
+}
+.why-techwave>*{
+    border-radius: 30px;
+    padding:  30px;
+    background-color: rgb(41, 18, 75);
+}
+.audio{
+    grid-area: audio;
+    color: aliceblue;
+}
+.mobile{
+    grid-area: mobile;
+    color: aliceblue;
+}
+.global{
+    grid-area: global;
+    color: aliceblue;
+}
+.exclusive{
+    grid-area:exclusive;
+    color: aliceblue;
+}
+.rich{
+    grid-area: rich;
+    color: aliceblue;
+}
+.why-techwave{
+    display: grid;
+    gap: 20px;
+     grid-template-columns: repeat(3, 1fr);
+    grid-template-areas:
+        "audio mobile mobile " 
+        "audio global global "
+        "exclusive exclusive  rich"     
+}
+.Featured-episode {
+    padding: 80px 10%;
+    background-color:#11071f ;
+}
+.Featured-episode h1{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    font-size: 45px;
+    color: #fff;
+    margin-bottom: 50px;
+}
+.Episodes {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    
+}
+.card {
+    background: linear-gradient(180deg, #2b0b4e, #1b062f);
+    border-radius: 20px;
+    padding: 18px;
+    color: #fff;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+.thumbnail img {
+    width: 50vh;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    border-radius: 16px;
+}
+.card h3 {
+    margin: 16px 0 8px;
+    font-size: 25px;
+    line-height: 1.5;
+}
+.card p {
+    font-size: 18px;
+    color: #cfcfcf;
+    line-height: 1.6;
+}
+.duration {
+    display: inline-block;
+    margin-top: 12px;
+    font-size: 13px;
+    color: #2cff9a;
+    font-weight: 500;
+}
+.the-host{
+    margin-top: 50px;
+}
+.meet-host{
+    background-color: rgb(33, 9, 41);
+    border-radius: 40px;
+    display: flex;
+}
+.Alex-kumar img{
+    padding: 20px;
+
+}
+.Host-details h2{
+    padding-top: 50px;
+    font-size: 30px;
+    color: #fff;
+}
+.Host-details p{
+    padding-top: 15px;
+    font-size: 18px;
+    color: #b9b9b9;
+}
+.social-image{
+    display: flex;
+    gap: 10px;
+    padding-top: 10px;
+}
+footer {
+    min-height: 50vh;
+    width: 100%;
+    background-image: url("../images/footer-bg.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    position: relative;
+    color: #fff;
+}
+.footer-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    text-align: center;
+    position: relative;
+}
+.footer-text h1 {
+    font-size: 48px;
+    font-weight: bold;
+    margin: 0;
+}
+.footer-text h1 span {
+    background: linear-gradient(90deg, #ff00ff, #ff5a00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.footer-icons {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+.footer-icons a img {
+    width: 30px;
+    height: 30px;
+    filter: brightness(0) invert(1);
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+/* responsive for mobile device */
+
+@media screen and (max-width: 576px) {
+
+    .nav-container{
+        gap: 15px;
+        margin: 0 20px;
+        text-align: center;
+    }
+    .menu ul li a{
+        display: none;
+    }
+    .btn-primary button{
+        display: none;
+    }
+
+
+    .circle-image{
+        padding-top: 100px;
+    }
+
+    .tech-btn-container h2{
+        font-size: 28px;
+    }
+
+    .tech-btn-container p{
+        font-size: 16px;
+    }
+
+    .btn-container{
+        flex-direction: column;
+    }
+
+    .about-product h2{
+        font-size: 28px;
+    }
+
+    .about-product p{
+        font-size: 16px;
+        padding: 0 15px;
+    }
+
+    .stats-section{
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .why-techwave{
+        margin: 0 20px;
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "audio"
+            "mobile"
+            "global"
+            "exclusive"
+            "rich";
+    }
+
+    .Episodes{
+        flex-direction: column;
+    }
+
+    .thumbnail img{
+        width: 100%;
+        height: auto;
+    }
+
+    .meet-host{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .Host-details h2{
+        padding-top: 10px;
+    }
+    .social-image{
+        display: flex;
+         align-items: center;
+         justify-content: center;
+         padding-bottom: 10px;
+}
+.footer-text h1 {
+        font-size: 36px;
+    }
+
+    .footer-icons a img {
+        width: 25px;
+        height: 25px;
+    }
+}
+/*for large screen */
+
+@media (min-width: 1200px) {
+    .hambar{
+        display: none;
+    }
+
+
+    .nav-container{
+        margin: 0 150px;
+    }
+
+    .why-techwave{
+        margin: 0 200px;
+    }
+
+    .Featured-episode{
+        padding: 100px 15%;
+    }
+}
